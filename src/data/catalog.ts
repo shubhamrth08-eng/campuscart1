@@ -1,3 +1,8 @@
+import heroHostelImg from '../assets/images/campuscart_hero_hostel_1796063203429.jpg';
+import categoryFoodImg from '../assets/images/category_campus_food_1796063205146.jpg';
+import categorySnacksImg from '../assets/images/category_campus_snacks_1796063203107.jpg';
+import categoryStationeryImg from '../assets/images/category_campus_stationery_1796063205415.jpg';
+import categoryEssentialsImg from '../assets/images/category_daily_essentials_1796063205887.jpg';
 import {
   CategoryMeta,
   DeliveryWindow,
@@ -6,8 +11,7 @@ import {
   UserProfile,
 } from '../types/campuscart';
 
-export const HERO_IMAGE_PATH =
-  '/src/assets/images/campuscart_hero_hostel_1796063203429.jpg';
+export const HERO_IMAGE_PATH = heroHostelImg;
 
 export const HOSTEL_BLOCKS = [
   'Hostel Block A (Boys)',
@@ -23,7 +27,7 @@ export const CATEGORIES: CategoryMeta[] = [
     id: 'Snacks',
     title: 'Snacks',
     tagline: 'Late-night crunch & quick desk fuel',
-    image: '/src/assets/images/category_campus_snacks_1796063203107.jpg',
+    image: categorySnacksImg,
     imageAlt:
       'Roasted spiced makhana, crispy potato chips, dark chocolate bar, and instant noodles cup on a desk',
   },
@@ -31,7 +35,7 @@ export const CATEGORIES: CategoryMeta[] = [
     id: 'Food',
     title: 'Food',
     tagline: 'Fresh campus sandwiches, chai & cold coffee',
-    image: '/src/assets/images/category_campus_food_1796063205146.jpg',
+    image: categoryFoodImg,
     imageAlt:
       'Toasted paneer grilled sandwich, kulhad masala chai, and chilled cold coffee on a study desk',
   },
@@ -39,7 +43,7 @@ export const CATEGORIES: CategoryMeta[] = [
     id: 'Stationery',
     title: 'Stationery',
     tagline: 'Notebooks, gel pens & last-minute exam supplies',
-    image: '/src/assets/images/category_campus_stationery_1796063205415.jpg',
+    image: categoryStationeryImg,
     imageAlt:
       'Spiral ruled notebook, blue and black gel pens, pastel highlighters, sticky notes, and clear ruler',
   },
@@ -47,7 +51,7 @@ export const CATEGORIES: CategoryMeta[] = [
     id: 'Daily Essentials',
     title: 'Daily Essentials',
     tagline: 'Toiletries, laundry sachets & room basics',
-    image: '/src/assets/images/category_daily_essentials_1796063205887.jpg',
+    image: categoryEssentialsImg,
     imageAlt:
       'Botanical face wash tube, toothbrush in tumbler, folded white cotton towel, tissues, and lip balm',
   },
